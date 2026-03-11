@@ -19,3 +19,17 @@ Apple
 Resumo da Diferença:
 Instagram: Mídia Social / Publicidade.
 Blacktag: Ticketing / Gestão de Eventos. 
+
+
+
+Seu projeto transita entre dois domínios principais, criando uma solução híbrida:
+Rede Social de Nicho (Social Networking): Focada em conexões baseadas em interesses e atividades em comum (como o Strava ou o Meetup).
+Gestão de Eventos e Comunidades (Event Tech): Focada na logística, confirmações (RSVP) e divulgação de informações para grupos ou o público geral.
+Domínio Principal
+O termo técnico mais adequado para o seu negócio é Social Discovery & Event Management. O foco não é apenas "conversar", mas facilitar que as pessoas se encontrem no mundo real ou virtual através de atividades e programas específicos.
+Diferenciais do seu modelo:
+C2C (Consumer to Consumer): Pessoas físicas criando atividades (ex: "quem quer jogar vôlei hoje?").
+
+B2C (Business to Consumer): Empresas criando eventos para engajamento e venda.
+Privacidade Granular: A capacidade de alternar entre "Aberto", "Grupo Restrito" e "Privado" é o que define o seu diferencial de governança de comunidade.
+Você já pensou se o foco inicial do app seria mais voltado para atividades casuais/esportivas ou para eventos corporativos/festas?
