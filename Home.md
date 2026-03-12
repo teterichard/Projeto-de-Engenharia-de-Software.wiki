@@ -57,7 +57,7 @@ Você já pensou se o foco inicial do app seria mais voltado para atividades cas
 
 Necessidade de negocio:
  - Organização de atividades e eventos, onde pessoas que buscam fazer atividades fisicas com outras pessoas,organizar eventos com amigos, encontrar atividades por perto, conhecer pessoas novas ou apenas querem organizar sua agenda de eventos possam resolver seus problemas. Nossa solução busca trazer a organização e influenciar novas relações. Empresas de eventos de atividade fisica tambem podem se organizar por aqui, permitindo divulgar suas atividades e ter um controle de quem irá comparecer, engajando um maior publico, visto que quando um usuario confirma pesenca seus amigos sao notificados sobre este evento. tambem sera possivel seguir perfis e temas para que voce seja notificado sobre eventos de seu interesse.
-
+https://miro.com/welcomeonboard/NDh3REJWSDZoRW9NZEZlemJiMXR1b2lTemxhWnJJbm9TRStXVVhyUlIyVU91SHJscFRMVWVZcmhyM29wMVJXcVgvdzhOQTlUbGlFYVBHK3pBT21YNWhYZVFYbVl5bGYyVU1YRlRnVnZabGgxc1UvVVU4TTRRVmZuN080Ym1OblpBS2NFMDFkcUNFSnM0d3FEN050ekl3PT0hdjE=?share_link_id=568362996456 
 
 ```mermaid
 flowchart LR
