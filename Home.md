@@ -46,3 +46,81 @@ Você já pensou se o foco inicial do app seria mais voltado para atividades cas
 1.2 Visão atual do Negócio
 2 < Realizar uma análise do processo atual denominado “As Is” (como é).> Elaborar um diagrama de Atividades ou BPMN de Como é os Processos Principais do Cenário de negócio definido pelo Grupo.
  
+
+
+
+
+
+
+
+
+
+Necessidade de negocio:
+ - Organização de atividades e eventos, onde pessoas que buscam fazer atividades fisicas com outras pessoas,organizar eventos com amigos, encontrar atividades por perto, conhecer pessoas novas ou apenas querem organizar sua agenda de eventos possam resolver seus problemas. Nossa solução busca trazer a organização e influenciar novas relações. Empresas de eventos de atividade fisica tambem podem se organizar por aqui, permitindo divulgar suas atividades e ter um controle de quem irá comparecer, engajando um maior publico, visto que quando um usuario confirma pesenca seus amigos sao notificados sobre este evento. tambem sera possivel seguir perfis e temas para que voce seja notificado sobre eventos de seu interesse.
+
+
+```mermaid
+flowchart LR
+
+%% ===== Pool: Usuários =====
+subgraph P1["Pool: Usuários"]
+direction LR
+
+  %% Lane: Pessoa
+  subgraph L1["Lane: Pessoa"]
+    A((Início: Planejar Sábado))
+    B[Está em dúvida sobre o que fazer]
+    C[Procura eventos no Instagram]
+    D{Encontrou evento interessante?}
+    E[Pergunta a um amigo]
+  end
+
+  %% Lane: Amigos
+  subgraph L2["Lane: Amigos"]
+    F{Amigo quer ir?}
+    G[Confirmam interesse no evento]
+    H[Chamam mais amigos]
+  end
+
+end
+
+%% ===== Pool: Plataformas Digitais =====
+subgraph P2["Pool: Plataformas Digitais"]
+direction LR
+
+  %% Lane: Instagram
+  subgraph L3["Lane: Instagram"]
+    I[Visualizar posts ou stories do evento]
+  end
+
+  %% Lane: WhatsApp
+  subgraph L4["Lane: WhatsApp"]
+    J[Conversar e combinar presença]
+    K[Adicionar mais amigos ao grupo/conversa]
+  end
+
+end
+
+%% ===== Pool: Empresa Organizadora =====
+subgraph P3["Pool: Sephora"]
+direction LR
+
+  %% Lane: Website
+  subgraph L5["Lane: Site do Evento"]
+    L[Acessar site do evento]
+    M[Preencher inscrição]
+    N[Realizar pagamento]
+    O[Receber confirmação de inscrição]
+  end
+
+end
+
+%% ===== Fluxo principal =====
+A --> B --> C --> I --> D
+D -- Não --> C
+D -- Sim --> E --> J --> F
+F -- Não --> B
+F -- Sim --> G --> H --> K --> L
+L --> M --> N --> O
+O --> P[Guardar confirmação manualmente]
+P --> Q((Fim))
