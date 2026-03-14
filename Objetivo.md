@@ -1,12 +1,8 @@
 # 1	Objetivo
 
-O objetivo deste projeto é o desenvolvimento de uma plataforma digital que permita **organizar, divulgar e participar de atividades físicas e eventos sociais**, facilitando a conexão entre pessoas com interesses semelhantes.
+O objetivo deste projeto é o desenvolvimento de uma plataforma digital chamada Topa-aí que permita **organizar, divulgar e participar de atividades físicas e eventos sociais**, facilitando a conexão entre pessoas com interesses semelhantes. O Topa-aí pretende resolver problemas relacionados à **dificuldade de encontrar atividades em grupo**, **organizar eventos com amigos**, **descobrir novas experiências** e **gerenciar a participação em eventos e atividades do dia a dia**.
 
-A plataforma pretende resolver problemas relacionados à **dificuldade de encontrar atividades em grupo**, **organizar eventos com amigos**, **descobrir novas experiências** e **gerenciar a participação em eventos e atividades do dia a dia**.
-
-Além de atender personas individuais, a solução também busca atender **organizadores de eventos e empresas que promovem atividades físicas ou encontro de consumidores**, oferecendo ferramentas que facilitem a divulgação de eventos, o controle de participantes e o engajamento do público.
-
-A ideia central da plataforma é **estimular a interação social por meio de atividades presenciais**, utilizando recursos de descoberta de eventos, notificações sociais e organização de agendas.
+Além de atender personas individuais, a solução também busca atender **organizadores de eventos e empresas que promovem atividades físicas ou encontro de consumidores**, oferecendo ferramentas que facilitem a divulgação de eventos, o controle de participantes e o engajamento do público. A ideia central da plataforma é **estimular a interação social por meio de atividades presenciais**, utilizando recursos de descoberta de eventos, notificações sociais e organização de agendas.
 
 
 ***
