@@ -1,10 +1,40 @@
 # 2	Contexto de Negócio e Processos
-[Apresente de forma objetiva o contexto de negócio de seu projeto]
+
+O projeto está inserido no contexto de organização e descoberta de atividades sociais e físicas entre pessoas com interesses semelhantes. Atualmente, muitos eventos e encontros são organizados de maneira informal, principalmente por meio de aplicativos de mensagens ou redes sociais. Essa forma de organização gera dificuldades como perda de informações importantes, falta de controle de participantes e baixa visibilidade dos eventos. Além disso, pessoas interessadas em participar de atividades físicas ou sociais muitas vezes enfrentam dificuldades para encontrar eventos próximos ou grupos com interesses compatíveis. Organizadores de eventos também encaram desafios na divulgação e na gestão de participantes.
+
+Nesse cenário, surge a proposta de uma plataforma digital que permita centralizar a organização de atividades e eventos, facilitando tanto para usuários interessados em participar quanto para organizadores que desejam divulgar suas atividades e até mesmo ampliar seu público. A solução proposta permite que usuários do Topa-aí criem atividades, convidem outras pessoas, confirmem presença em eventos e recebam notificações sobre atividades relevantes. Dessa forma, a plataforma busca melhorar a organização das interações sociais e incentivar a participação em atividades coletivas.
+
+***
 
 ### 2.1	Modelo de Negócio Proposto
-[Coloque aqui seu diagrama de Atividades/BPMN do Processo Proposto To Be]
+O modelo de negócio proposto consiste em uma plataforma que conecta pessoas interessados em participar de atividades em coletivo ou organizações que desejam promovê-las. No processo proposto, um usuário pode criar uma atividade informando detalhes e, pós a criação, essa atividade pode ser visualizada por outros usuários da plataforma, dependendo da visibilidade (privada ou pública). Os usuários podem então demonstrar interesse ou confirmar participação na atividade. Além disso, o criador da atividade pode enviar convites para outros usuários, incentivando sua participação.
+
+Sempre que ocorre alguma interação relevante, como o envio de um convite ou confirmação de participação, o sistema pode gerar notificações para os usuários envolvidos, mantendo todos informados sobre atualizações relacionadas às atividades.
+
+Esse fluxo de interação cria um ambiente onde eventos podem ser facilmente organizados, divulgados e acompanhados pelos participantes.
+<img width="1735" height="563" alt="Captura de tela 2026-03-13 204137" src="https://github.com/user-attachments/assets/0fb69baf-6f31-4605-8f6e-70ad354bb919" />
+<img width="1708" height="571" alt="Captura de tela 2026-03-13 204112" src="https://github.com/user-attachments/assets/3cc0f200-289d-45f5-9630-985dc443e997" />
+
+
+***
 
 ### 2.2	Diagrama de Classes de Domínio
-[Coloque aqui o Diagrama de Classes de Domínio]
+As classes identificadas no domínio incluem Usuário, Atividade, Convite, Notificação e Participação.
 
-[Elabore um dicionário de Dados do diagrama de Classes de Dominio – Tabela com Nome da Classe e breve descrição do classe]
+<img width="425" height="456" alt="image" src="https://github.com/user-attachments/assets/2be9c379-2035-4226-9845-61daf9e5ada1" />
+<img width="425" height="456" alt="image" src="https://github.com/user-attachments/assets/90ede491-6be7-488b-986e-92ef125416d3" />
+
+
+
+
+> Dicionário de Dados das Classes
+
+* Usuário: representa os indivíduos que utilizam a plataforma. Cada usuário possui informações básicas como id, nome, email, localização, idade, gostos e prificiência, permitindo identificação e personalização da experiência dentro do sistema .
+
+* Atividade: representa os eventos ou atividades organizadas dentro da plataforma, contendo informações como id, título, descrição, tipo de atividade, nível de dificuldade, data, local, visibilidade (privada ou pública) e status. Um usuário pode criar atividades e também participar de atividades criadas por outros usuários.
+
+* Convite: representa os convites enviados entre usuários para participar de uma determinada atividade. Esse elemento permite que organizadores convidem pessoas específicas para eventos, e contem informações como id, id do remetente e do destinatário, data, status, título e corpo.
+
+* Participação: representa a confirmação de presença de um usuário em uma atividade e contem informações como id, id usuario, status de confirmação e a data  de confirmação. Essa classe funciona como uma entidade intermediária que registra quais usuários irão participar de determinada atividade, permitindo que se controle os participantes.
+
+* Notificação: representa as mensagens enviadas pelo sistema para informar os usuários sobre eventos importantes, como convites recebidos, confirmações de participação ou atualizações em atividades. Nela se emcontram o id, data de envio, corpo da notificação, tipo e o título.
