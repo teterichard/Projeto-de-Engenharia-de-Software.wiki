@@ -12,8 +12,8 @@ O modelo de negócio proposto consiste em uma plataforma que conecta pessoas int
 Sempre que ocorre alguma interação relevante, como o envio de um convite ou confirmação de participação, o sistema pode gerar notificações para os usuários envolvidos, mantendo todos informados sobre atualizações relacionadas às atividades.
 
 Esse fluxo de interação cria um ambiente onde eventos podem ser facilmente organizados, divulgados e acompanhados pelos participantes.
-<img width="1735" height="563" alt="Captura de tela 2026-03-13 204137" src="https://github.com/user-attachments/assets/0fb69baf-6f31-4605-8f6e-70ad354bb919" />
-<img width="1708" height="571" alt="Captura de tela 2026-03-13 204112" src="https://github.com/user-attachments/assets/3cc0f200-289d-45f5-9630-985dc443e997" />
+<img width="1735" height="543" alt="Captura de tela 2026-03-13 204137" src="https://github.com/user-attachments/assets/0fb69baf-6f31-4605-8f6e-70ad354bb919" />
+<img width="1708" height="551" alt="Captura de tela 2026-03-13 204112" src="https://github.com/user-attachments/assets/3cc0f200-289d-45f5-9630-985dc443e997" />
 
 
 ***
@@ -21,7 +21,6 @@ Esse fluxo de interação cria um ambiente onde eventos podem ser facilmente org
 ### 2.2	Diagrama de Classes de Domínio
 As classes identificadas no domínio incluem Usuário, Atividade, Convite, Notificação e Participação.
 
-<img width="425" height="456" alt="image" src="https://github.com/user-attachments/assets/2be9c379-2035-4226-9845-61daf9e5ada1" />
 <img width="425" height="456" alt="image" src="https://github.com/user-attachments/assets/90ede491-6be7-488b-986e-92ef125416d3" />
 
 
