@@ -1518,27 +1518,21 @@ ID RF | Descrição
 1 | O sistema deve permitir o cadastro de usuários
 2 | O sistema deve permitir login e logout de usuários
 3 | O usuário (organizador) deve poder criar uma atividade
-4 | O usuário (organizador) deve poder editar e excluir uma   atividade criada
-5 | O sistema deve permitir inserir informações na atividade   (local, tipo, dificuldade, data)
+4 | O usuário (organizador) deve poder editar e excluir uma atividade criada
+5 | O sistema deve permitir inserir informações na atividade (local, tipo, dificuldade, data)
 6 | O sistema deve permitir atividades públicas e privadas
-7 | O usuário (organizador) deve poder convidar outros     usuários para uma atividade |   | O usuário (organizador) deve poder convidar outros     usuários para uma atividade
- 
-O usuário (organizador) deve poder convidar outros     usuários para uma atividade
-8 | Usuários convidados devem poder aceitar ou recusar   convites
-9 | O sistema deve permitir solicitar participação em   atividades
+7 | O usuário (organizador) deve poder convidar outros usuários para uma atividade
+8 | Usuários convidados devem poder aceitar ou recusar convites
+9 | O sistema deve permitir solicitar participação em atividades
 10 | O organizador da atividade deve   aprovar ou rejeitar solicitações
-11 | O sistema deve alterar o status da atividade (agendada,   ativa, cancelada, concluída)
-12 | O sistema deve permitir avaliação da atividade após sua   conclusão
-13 | Participantes devem poder avaliar a atividade |   | Participantes devem poder avaliar a atividade
- 
-Participantes devem poder avaliar a atividade
+11 | O sistema deve alterar o status da atividade (agendada, ativa, cancelada, concluída)
+12 | O sistema deve permitir avaliação da atividade após sua conclusão
+13 | Participantes devem poder avaliar a atividade 
 14 | O organizador da atividade deve poder avaliar   participantes
 15 | O sistema deve permitir criação de comunidades
 16 | Usuários devem poder entrar e sair de comunidades
 17 | O sistema deve permitir interação dentro das comunidades
-18 | O sistema deve permitir avaliação de comunidades após 3     meses de participação |   | O sistema deve permitir avaliação de comunidades após 3     meses de participação
- 
-O sistema deve permitir avaliação de comunidades após 3     meses de participação
+18 | O sistema deve permitir avaliação de comunidades após 3 meses de participação 
 19 | O sistema deve filtrar atividades por faixa etária   (menores e maiores de idade)
 
 
@@ -2297,18 +2291,14 @@ style='mso-bookmark:_Toc492364720'> - Lista de Requisitos não funcionais</span>
 
 ID RNF | Descrição | Classificação
 -- | -- | --
-  | O sistema deve ser responsivo | Usabilidade
-  | O tempo de resposta deve ser inferior a 3 segundos | Desempenho
-  | O sistema deve suportar múltiplos usuários simultâneos |   | O sistema deve suportar múltiplos usuários simultâneos | Escalabilidade
- 
-O sistema deve suportar múltiplos usuários simultâneos
-  | Os dados dos usuários devem ser   protegidos (criptografia de senha) | Segurança
-  | O sistema deve garantir   integridade dos dados | Confiabilidade
-  | O sistema deve garantir controle de acesso (ex:     atividades privadas) |   | O sistema deve garantir controle de acesso (ex:     atividades privadas) | Segurança
- 
-O sistema deve garantir controle de acesso (ex:     atividades privadas)
-  | O sistema deve armazenar histórico de atividades e   avaliações | Confiabilidade
-  | O sistema deve validar idade para aplicar restrições de   conteúdo | Segurança
+  1| O sistema deve ser responsivo | Usabilidade
+  2| O tempo de resposta deve ser inferior a 3 segundos | Desempenho
+  3| O sistema deve suportar múltiplos usuários simultâneos | Escalabilidade
+  4| Os dados dos usuários devem ser   protegidos (criptografia de senha) | Segurança
+  5| O sistema deve garantir   integridade dos dados | Confiabilidade
+  6| O sistema deve garantir controle de acesso (ex:     atividades privadas) | Segurança
+  7| O sistema deve armazenar histórico de atividades e   avaliações | Confiabilidade
+  8| O sistema deve validar idade para aplicar restrições de   conteúdo | Segurança
 
 
 
