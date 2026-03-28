@@ -1,3 +1,7 @@
+# 3.1	Diagrama de Casos de Uso 
+<img width="382" height="323" alt="image" src="https://github.com/user-attachments/assets/82ecf814-b07d-4c97-ac2b-13d05516a6dd" />
+
+
 # 3.2	Especificação do Cenário de Caso de Uso
 ### Descrição do caso de uso - inscrever em atividades
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -759,12 +763,29 @@ Pós-condições | Ter inscrição cadastrada no sistema, consequentemente   ocu
 
 
 
+
+
+
+
+# 3.3	Diagrama de Estados
+
+
+
+<img width="432" height="784" alt="image" src="https://github.com/user-attachments/assets/fee3272c-ea2a-4d32-81bf-372195620b57" />
+
+
+
+
+
+# 3.4	Protótipo
+
+
 <!--EndFragment-->
 </body>
 
 </html>
 
-### 3.5	Requisitos Funcionais
+# 3.5	Requisitos Funcionais
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
