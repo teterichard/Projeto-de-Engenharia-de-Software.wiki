@@ -1551,9 +1551,30 @@ Considero estória atendida se for possível
 6. recusar ou aceitar as solicitações dos  usuários  (caçador/procurador/passeador)
 
 
+### Descrição do caso de uso - criar comunidade
+
+Eu como organizador
+
+Gostaria de criar uma atividade, como por exemplo jogar basquete
+
+Para que seja possível efetuá-la em conjunto, ou seja, nesse caso, formar pelo menos dois times para jogar
+
+Considero estória atendida se for possível
+
+1. logar no topa-aí
+
+2. criar uma atividade na plataforma
+
+3. definir data e horário, local, número de integrantes, modalidade, nível, público-alvo e visibilidade (pública ou privada) para a atividade
+
+4. conseguir convidar pessoas (caçador/procurador/passeador) específicas para participar
+
+5. receber solicitação de participação de outros usuários  (caçador/procurador/passeador)
+
+6. recusar ou aceitar as solicitações dos  usuários  (caçador/procurador/passeador)
 
 
-
+....
 
 
 
