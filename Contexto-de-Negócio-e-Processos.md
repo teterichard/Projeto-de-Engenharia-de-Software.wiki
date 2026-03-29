@@ -12,8 +12,10 @@ O modelo de negócio proposto consiste em uma plataforma que conecta pessoas int
 Sempre que ocorre alguma interação relevante, como o envio de um convite ou confirmação de participação, o sistema pode gerar notificações para os usuários envolvidos, mantendo todos informados sobre atualizações relacionadas às atividades.
 
 Esse fluxo de interação cria um ambiente onde eventos podem ser facilmente organizados, divulgados e acompanhados pelos participantes.
+
 <img width="1735" height="543" alt="Captura de tela 2026-03-13 204137" src="https://github.com/user-attachments/assets/0fb69baf-6f31-4605-8f6e-70ad354bb919" />
 <img width="1708" height="551" alt="Captura de tela 2026-03-13 204112" src="https://github.com/user-attachments/assets/3cc0f200-289d-45f5-9630-985dc443e997" />
+
 
 
 ***
@@ -57,6 +59,7 @@ classDiagram
         +string descricao
         +string tipo
         +string nivel
+        +string publicoAlvo     
         +datetime dataHora
         +int capacidadeMaxima
         +string visibilidade
@@ -104,7 +107,7 @@ classDiagram
 
     Usuario "1" --> "0..*" Comunidade : "Cria/Dono"
     Usuario "1" --> "0..*" MembroComunidade : "Participa"
-    Comunidade "1" --> "0..*" MembroComunidade : "Possui"
+    Comunidade "1" --* "0..*" MembroComunidade : "Possui"
     
     Usuario "1" --> "0..*" Convite : "Envia/Recebe"
     Atividade "1" --> "0..*" Convite : "Referente a"
@@ -116,7 +119,7 @@ classDiagram
     Usuario "1" --> "0..*" Atividade : "Organiza (Individual)"
     
     Usuario "1" --> "0..*" Participacao : "Inscreve-se"
-    Atividade "1" --> "0..*" Participacao : "Recebe"
+    Atividade "1" --o "0..*" Participacao : "Recebe"
     
     Usuario "1" --> "0..*" Avaliacao : "Escreve"
     Avaliacao "*" --> "1" Atividade : "Referente a"
