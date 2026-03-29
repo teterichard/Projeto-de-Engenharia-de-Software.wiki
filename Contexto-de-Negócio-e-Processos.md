@@ -19,7 +19,7 @@ Esse fluxo de interação cria um ambiente onde eventos podem ser facilmente org
 ***
 
 ### 2.2	Diagrama de Classes de Domínio
-As classes identificadas no domínio incluem Usuário, Atividade, Convite, Notificação e Participação.
+As classes identificadas no domínio incluem Usuário, Atividade, Convite, Notificação, MembroComunidade, Comunidade, Mensagem e Participação.
 
 ```mermaid
 classDiagram
