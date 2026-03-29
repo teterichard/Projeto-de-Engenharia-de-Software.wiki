@@ -82,6 +82,14 @@ classDiagram
         +realizarCheckIn()
     }
 
+    class CheckIn {
+        +int idCheckIn
+        +DateTime dataHoraEntrada
+        +String status (confirmado/pendente)
+        +realizarCheckIn()
+        +cancelarCheckIn()
+    }
+
     class Avaliacao {
         +int id
         +int nota (1-5)
@@ -95,6 +103,7 @@ classDiagram
         +string conteudo
         +datetime dataEnvio
     }
+
     class Convite {
         +int id
         +int id_remetente
@@ -128,6 +137,8 @@ classDiagram
     
     Usuario "1" --> "0..*" Participacao : "Inscreve-se"
     Atividade "1" --o "0..*" Participacao : "Recebe"
+
+    Participacao "1" -- "1" CheckIn : "Gera/Confirma"
     
     Usuario "1" --> "0..*" Avaliacao : "Escreve"
     Avaliacao "*" --> "1" Atividade : "Referente a"
