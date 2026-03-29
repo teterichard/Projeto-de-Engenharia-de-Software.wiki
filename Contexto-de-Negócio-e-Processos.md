@@ -104,10 +104,6 @@ classDiagram
     Comunidade "1" --> "0..*" Mensagem : "Possui Chat"
     Usuario "1" --> "0..*" Mensagem : "Envia"
 
-<img width="425" height="456" alt="image" src="https://github.com/user-attachments/assets/90ede491-6be7-488b-986e-92ef125416d3" />
-
-
-
 
 > Dicionário de Dados das Classes
 
