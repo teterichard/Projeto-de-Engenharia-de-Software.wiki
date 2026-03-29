@@ -1592,6 +1592,16 @@ Considero estória atendida se for possível
 
 # 3.4	Protótipo
 
+https://github.com/user-attachments/assets/54566782-bd23-4332-97e0-333308969294
+
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/51eab5cc-343d-4a42-831f-c592e4a23aa8" />
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/6ba29a03-7500-4e2d-bc86-3528208ded49" />
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/6b03c1c2-c7c6-42b3-b041-169f554d2e38" />
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/d6f4c7a0-54d1-45d3-85f6-bac45fc6531e" />
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/edf96a5b-cb02-4226-b896-0020f522c811" />
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/cb5332e1-f2b5-4205-9d28-2d1e79e072a3" />
+
+
 
 <!--EndFragment-->
 </body>
