@@ -21,87 +21,89 @@ Esse fluxo de interação cria um ambiente onde eventos podem ser facilmente org
 ### 2.2	Diagrama de Classes de Domínio
 As classes identificadas no domínio incluem Usuário, Atividade, Convite, Notificação e Participação.
 
-`classDiagram`
-    `class Usuario {`
-        `+int id`
-        `+string nome`
-        `+string email`
-        `+string bio`
-        `+string localidade`
-        `+string proficiencia`
-        `+criarAtividade()`
-        `+entrarComunidade()`
-        `+avaliar()`
-    `}`
+```mermaid
+classDiagram
+    class Usuario {
+        +int id
+        +string nome
+        +string email
+        +string bio
+        +string localidade
+        +string proficiencia
+        +criarAtividade()
+        +entrarComunidade()
+        +avaliar()
+    }
 
-    `class Comunidade {`
-        `+int id`
-        `+string nome`
-        `+string descricao`
-        `+bool ehPrivada`
-        `+string dataCriacao`
-        `+adicionarMembro()`
-    `}`
+    class Comunidade {
+        +int id
+        +string nome
+        +string descricao
+        +bool ehPrivada
+        +string dataCriacao
+        +adicionarMembro()
+    }
 
-    `class MembroComunidade {`
-        `+int id_usuario`
-        `+int id_comunidade`
-        `+string papel (Admin/Membro)`
-        `+string dataEntrada`
-    `}`
+    class MembroComunidade {
+        +int id_usuario
+        +int id_comunidade
+        +string papel (Admin/Membro)
+        +string dataEntrada
+    }
 
-    `class Atividade {`
-        `+int id`
-        `+string titulo`
-        `+string descricao`
-        `+string tipo`
-        `+string nivel`
-        `+datetime dataHora`
-        `+int capacidadeMaxima`
-        `+string visibilidade`
-        `+string status`
-    `}`
+    class Atividade {
+        +int id
+        +string titulo
+        +string descricao
+        +string tipo
+        +string nivel
+        +datetime dataHora
+        +int capacidadeMaxima
+        +string visibilidade
+        +string status
+    }
 
-    `class Participacao {`
-        `+int id`
-        `+string status (Confirmado/Pendente)`
-        `+bool checkInRealizado`
-        `+datetime dataCheckIn`
-        `+realizarCheckIn()`
-    `}`
+    class Participacao {
+        +int id
+        +string status (Confirmado/Pendente)
+        +bool checkInRealizado
+        +datetime dataCheckIn
+        +realizarCheckIn()
+    }
 
-    `class Avaliacao {`
-        `+int id`
-        `+int nota (1-5)`
-        `+string comentario`
-        `+string tipoAlvo (Usuario/Atividade/Comunidade)`
-        `+int id_alvo`
-    `}`
+    class Avaliacao {
+        +int id
+        +int nota (1-5)
+        +string comentario
+        +string tipoAlvo (Usuario/Atividade/Comunidade)
+        +int id_alvo
+    }
 
-    `class Mensagem {`
-        `+int id`
-        `+string conteudo`
-        `+datetime dataEnvio`
-    `}`
+    class Mensagem {
+        +int id
+        +string conteudo
+        +datetime dataEnvio
+    }
 
-    `%% Relacionamentos`
-    `Usuario "1" --> "0..*" Comunidade : "Cria/Dono"`
-    `Usuario "1" --> "0..*" MembroComunidade : "Participa"`
-    `Comunidade "1" --> "0..*" MembroComunidade : "Possui"`
+    %% Relacionamentos
+    Usuario "1" --> "0..*" Comunidade : "Cria/Dono"
+    Usuario "1" --> "0..*" MembroComunidade : "Participa"
+    Comunidade "1" --> "0..*" MembroComunidade : "Possui"
     
-    `Comunidade "1" --> "0..*" Atividade : "Hospeda"`
-    `Usuario "1" --> "0..*" Atividade : "Organiza (Individual)"`
+    Comunidade "1" --> "0..*" Atividade : "Hospeda"
+    Usuario "1" --> "0..*" Atividade : "Organiza (Individual)"
     
-    `Usuario "1" --> "0..*" Participacao : "Inscreve-se"`
-    `Atividade "1" --> "0..*" Participacao : "Recebe"`
+    Usuario "1" --> "0..*" Participacao : "Inscreve-se"
+    Atividade "1" --> "0..*" Participacao : "Recebe"
     
-    `Usuario "1" --> "0..*" Avaliacao : "Escreve"`
-    `Avaliacao "*" --> "1" Atividade : "Referente a"`
-    `Avaliacao "*" --> "1" Usuario : "Referente a (Perfil)"`
-    `Avaliacao "*" --> "1" Comunidade : "Referente a"`
+    Usuario "1" --> "0..*" Avaliacao : "Escreve"
+    Avaliacao "*" --> "1" Atividade : "Referente a"
+    Avaliacao "*" --> "1" Usuario : "Referente a (Perfil)"
+    Avaliacao "*" --> "1" Comunidade : "Referente a"
     
-    `Comunidade "1" --> "0..*" Mensagem : "Possui Chat"`
-    `Usuario "1" --> "0..*" Mensagem : "Envia"`
+    Comunidade "1" --> "0..*" Mensagem : "Possui Chat"
+    Usuario "1" --> "0..*" Mensagem : "Envia"
+
 <img width="425" height="456" alt="image" src="https://github.com/user-attachments/assets/90ede491-6be7-488b-986e-92ef125416d3" />
 
 
