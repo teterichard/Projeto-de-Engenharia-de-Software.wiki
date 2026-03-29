@@ -11,17 +11,18 @@ O modelo de negócio proposto consiste em uma plataforma que conecta pessoas int
 
 Sempre que ocorre alguma interação relevante, como o envio de um convite ou confirmação de participação, o sistema pode gerar notificações para os usuários envolvidos, mantendo todos informados sobre atualizações relacionadas às atividades.
 
-Esse fluxo de interação cria um ambiente onde eventos podem ser facilmente organizados, divulgados e acompanhados pelos participantes.
+Esse fluxo de interação cria um ambiente onde eventos podem ser facilmente organizados, divulgados e acompanhados pelos participantes.  
+
 
 <img width="1735" height="543" alt="Captura de tela 2026-03-13 204137" src="https://github.com/user-attachments/assets/0fb69baf-6f31-4605-8f6e-70ad354bb919" />
 <img width="1708" height="551" alt="Captura de tela 2026-03-13 204112" src="https://github.com/user-attachments/assets/3cc0f200-289d-45f5-9630-985dc443e997" />
 
-Assim, estes fluxos apresentam como o projeto é capaz de solucionar as problemáticas das personas apresentadas anteriormente em [1.2 Visão atual do negócio](https://github.com/teterichard/Projeto-de-Engenharia-de-Software/wiki/Objetivo#12vis%C3%A3o-atual-do-neg%C3%B3cio).
+Assim, estes fluxos apresentam como o projeto é capaz de solucionar as problemáticas das personas apresentadas anteriormente em [1.2 Visão atual do negócio](https://github.com/teterichard/Projeto-de-Engenharia-de-Software/wiki/Objetivo#12vis%C3%A3o-atual-do-neg%C3%B3cio).  
 
-<img width="5086" height="786" alt="Fluxo Angela" src="https://github.com/user-attachments/assets/a93cb574-d9ba-4dbd-afb4-22cf77f0fb44" />
-<img width="5050" height="791" alt="Fluxo Francisco" src="https://github.com/user-attachments/assets/1c3466a9-7a92-4886-9252-844effb5c35f" />
-<img width="4711" height="849" alt="Fluxo Mariana" src="https://github.com/user-attachments/assets/5159ef1d-4029-41a8-a933-d4a511e78c98" />
-
+  
+<img width="auto" height="auto" alt="Fluxo Angela" src="https://github.com/user-attachments/assets/a93cb574-d9ba-4dbd-afb4-22cf77f0fb44" />
+<img width="auto" height="auto" alt="Fluxo Francisco" src="https://github.com/user-attachments/assets/1c3466a9-7a92-4886-9252-844effb5c35f" />
+<img width="auto" height="auto" alt="Fluxo Mariana" src="https://github.com/user-attachments/assets/5159ef1d-4029-41a8-a933-d4a511e78c98" />
 
 
 
