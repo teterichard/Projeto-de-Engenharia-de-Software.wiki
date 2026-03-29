@@ -102,7 +102,8 @@ classDiagram
     Avaliacao "*" --> "1" Comunidade : "Referente a"
     
     Comunidade "1" --> "0..*" Mensagem : "Possui Chat"
-    Usuario "1" --> "0..*" Mensagem : "Envia"```
+    Usuario "1" --> "0..*" Mensagem : "Envia"
+```
 
 
 > Dicionário de Dados das Classes
