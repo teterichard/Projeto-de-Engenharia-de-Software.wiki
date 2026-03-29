@@ -84,12 +84,34 @@ classDiagram
         +string conteudo
         +datetime dataEnvio
     }
+    class Convite {
+        +int id
+        +int id_remetente
+        +int id_destinatario
+        +datetime dataEnvio
+        +string status
+        +string titulo
+        +string corpo
+    }
 
-    %% Relacionamentos
+    class Notificacao {
+        +int id
+        +datetime dataEnvio
+        +string titulo
+        +string corpo
+        +string tipo
+    }
+
     Usuario "1" --> "0..*" Comunidade : "Cria/Dono"
     Usuario "1" --> "0..*" MembroComunidade : "Participa"
     Comunidade "1" --> "0..*" MembroComunidade : "Possui"
     
+    Usuario "1" --> "0..*" Convite : "Envia/Recebe"
+    Atividade "1" --> "0..*" Convite : "Referente a"
+    
+    Usuario "1" --> "0..*" Notificacao : "Recebe"
+    Atividade "1" --> "0..*" Notificacao : "Gera"
+
     Comunidade "1" --> "0..*" Atividade : "Hospeda"
     Usuario "1" --> "0..*" Atividade : "Organiza (Individual)"
     
