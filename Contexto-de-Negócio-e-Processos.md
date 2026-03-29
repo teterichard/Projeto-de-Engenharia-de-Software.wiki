@@ -139,3 +139,9 @@ classDiagram
 * Participação: representa a confirmação de presença de um usuário em uma atividade e contem informações como id, id usuario, status de confirmação e a data  de confirmação. Essa classe funciona como uma entidade intermediária que registra quais usuários irão participar de determinada atividade, permitindo que se controle os participantes.
 
 * Notificação: representa as mensagens enviadas pelo sistema para informar os usuários sobre eventos importantes, como convites recebidos, confirmações de participação ou atualizações em atividades. Nela se emcontram o id, data de envio, corpo da notificação, tipo e o título.
+
+* Comunidade: representa grupos de usuários com interesses em comum que se reúnem na plataforma. Cada comunidade possui informações como id, nome, descrição, status de visibilidade (pública ou privada) e data de criação. Elas servem como núcleos onde os membros podem organizar atividades exclusivas e interagir entre si, permitindo uma organização mais segmentada do que as atividades avulsas.
+
+* Avaliação: representa o feedback qualitativo e quantitativo registrado dentro do sistema. contem informações como id, nota (escala numérica), comentário textual e a identificação do alvo (quem ou o que esta sendo avaliado ), Esta classe é versátil, permitindo que usuários avaliem a experiencia em uma atividade especifica ou a conduta de outro usuário, promovendo segurança e confiabilidade na plataforma.
+
+* Mensagem: representa as interações de texto em tempo real entre os usuários, principalmente dentro dos contexto das comunidades, contem o id, o conteúdo da mensagem e o registro de data e hora de envio. ela e fundamental para permitir a comunicação direta e a coordenação de detalhes das atividades sem que o usuario precise sair do aplicativo.
