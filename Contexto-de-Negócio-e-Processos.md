@@ -37,6 +37,7 @@ classDiagram
         +int id
         +string nome
         +string email
+        +string senha
         +string bio
         +string localidade
         +string proficiencia
