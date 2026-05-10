@@ -356,3 +356,48 @@ classDiagram
 ## Diagrama de classe com interfaces explícitas
 
 <img width="896" height="869" alt="DiagramaComponentes drawio" src="https://github.com/user-attachments/assets/955a0494-db8a-4fd1-ac7b-e08d7f079a8f" />
+
+---
+## Especificação de Padrões de Projeto e Arquitetura
+
+Com base nas necessidades do sistema Topa-aí, foram escolhidos seis padrões de projeto do catálogo GoF (Gang of Four). Esses padrões ajudam a organizar o sistema, facilitar manutenção e permitir que novas funcionalidades sejam adicionadas sem dificultar o desenvolvimento futuro.
+
+### Observer
+
+ O padrão Observer é da categoria comportamental. Ele permite que, quando um objeto mude de estado, outros objetos dependentes sejam avisados automaticamente. No Topa-aí, isso acontece quando um usuário entra em uma atividade. Nesse caso, os amigos podem ser notificados, o número de vagas é atualizado e o evento aparece no feed social. Da mesma forma, se uma atividade for cancelada, todos os participantes recebem avisos.
+ Sem esse padrão, a classe Atividade precisaria chamar diretamente cada serviço de notificação, deixando o sistema muito acoplado. Com o Observer, a atividade apenas dispara um evento e cada observador reage de forma independente. Além disso, novos canais como SMS ou WhatsApp podem ser adicionados facilmente.
+
+### Strategy
+
+ O Strategy também é um padrão comportamental. Ele permite trocar diferentes regras ou algoritmos sem alterar o restante do sistema. No Topa-aí, ele é usado nos filtros de busca de atividades, como localização, idade, dificuldade e modalidade. Cada filtro funciona como uma estratégia separada.
+ Também é aplicado nas regras de aprovação de participantes, permitindo aprovação automática, manual ou baseada em idade. Dessa forma, novas regras podem ser criadas sem modificar o código existente.
+
+### Builder
+
+ O Builder pertence à categoria de criação. Ele facilita a criação de objetos complexos com muitos atributos. No Topa-aí, a entidade Atividade possui vários campos, como título, descrição, data, local, capacidade e visibilidade. Como algumas informações são opcionais e o formulário é preenchido em etapas, o Builder permite montar o objeto aos poucos.
+ O objeto final só é criado quando o método `build()` é chamado, garantindo que todos os campos obrigatórios sejam validados antes do salvamento.
+
+### Facade
+
+ O Facade é um padrão estrutural que cria uma interface simples para acessar vários subsistemas. No Topa-aí, publicar uma atividade envolve diferentes serviços: notificações, controle de vagas, feed social, localização e convites. Sem o Facade, o controller precisaria coordenar todos esses serviços diretamente. Com uma classe `AtividadeFacade`, cada operação fica centralizada em um único método, deixando o código mais organizado e fácil de manter.
+
+### State
+
+ O State é um padrão comportamental que permite alterar o comportamento de um objeto conforme seu estado atual. No Topa-aí, uma atividade pode estar nos estados AGENDADA, ATIVA, CONCLUÍDA ou CANCELADA. Cada estado possui regras diferentes.
+
+Por exemplo:
+* AGENDADA → aceita inscrições;
+* ATIVA → permite check-in;
+* CONCLUÍDA → libera avaliações;
+* CANCELADA → bloqueia operações.
+
+ Com o State, cada estado possui sua própria lógica, evitando condicionais espalhadas pelo sistema e facilitando a criação de novos estados futuramente.
+
+### Decorator
+
+ O Decorator é um padrão estrutural que permite adicionar funcionalidades extras a um objeto de forma dinâmica. No Topa-aí, ele é usado no sistema de notificações. O usuário pode escolher receber notificações por app, push ou e-mail. Em vez de criar várias subclasses para cada combinação possível, os canais são adicionados como camadas. Assim, é possível combinar notificações facilmente e adicionar novos canais, como SMS, sem alterar as classes já existentes.
+ Além disso, decoradores extras podem registrar logs de envio para garantir rastreabilidade.
+
+### Conclusão
+
+Os seis padrões escolhidos ajudam a resolver os principais desafios do Topa-aí, como criação de objetos complexos, controle de estados e flexibilidade do sistema. Com eles, novas funcionalidades podem ser adicionadas com mais facilidade, mantendo o código organizado, reutilizável e de fácil manutenção.
