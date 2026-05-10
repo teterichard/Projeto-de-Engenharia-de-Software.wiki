@@ -353,3 +353,6 @@ classDiagram
     Notificacao      ..> TipoNotificacaoEnum    : usa
     Avaliacao        ..> TipoAvaliacaoEnum      : usa
  ```
+## Diagrama de classe com interfaces explícitas
+
+<img width="896" height="869" alt="DiagramaComponentes drawio" src="https://github.com/user-attachments/assets/955a0494-db8a-4fd1-ac7b-e08d7f079a8f" />
