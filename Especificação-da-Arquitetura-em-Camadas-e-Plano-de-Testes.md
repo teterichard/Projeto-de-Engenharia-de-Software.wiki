@@ -162,5 +162,22 @@ O caso de uso **"Inscrever-se em atividade"** foi escolhido como principal por t
 | CT-07 | Filtros combinados | Básico (passo 3) | Lista filtrada corretamente | RF-05 (filtros múltiplos) | Strategy (filtros) |
 
 ***
-#Diagrama de Pacotes
+# Diagrama de Pacotes
+
+O diagrama abaixo representa a arquitetura em pacotes do sistema, demonstrando a separação entre interface, regras de negócio, entidades do domínio, serviços externos e persistência de dados.
+
+A estrutura foi organizada para facilitar a manutenção, escalabilidade e reutilização de componentes, seguindo princípios de modularização e separação de responsabilidades.
+
+Principais divisões:
+- <span style="color:#d4b24c"><strong>Telas e Componentes</strong></span>: responsáveis pela interface do usuário.
+- <span style="color:#5b9b5b"><strong>Casos de Uso</strong></span>: gerenciamento das funcionalidades principais do sistema.
+- <span style="color:#c96b6b"><strong>Domínio</strong></span>: entidades e interfaces de repositório.
+- <span style="color:#8c6bb1"><strong>Infraestrutura e Serviços</strong></span>: integração com banco de dados, autenticação, notificações e geolocalização.
+- <span style="color:#d6a85f"><strong>Implementações de Repositório e Serviços</strong></span>: camada responsável pela comunicação com os dados e serviços externos.
+
+***
+
+## Diagrama
+
 <img width="1252" height="840" alt="DiagramaPacotes OFICIAL drawio" src="https://github.com/user-attachments/assets/979cd67a-c6a7-4210-9b58-f47d0e3b70e4" />
+
