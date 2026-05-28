@@ -162,4 +162,5 @@ O caso de uso **"Inscrever-se em atividade"** foi escolhido como principal por t
 | CT-07 | Filtros combinados | Básico (passo 3) | Lista filtrada corretamente | RF-05 (filtros múltiplos) | Strategy (filtros) |
 
 ***
+#Diagrama de Pacotes
 <img width="1252" height="840" alt="DiagramaPacotes OFICIAL drawio" src="https://github.com/user-attachments/assets/979cd67a-c6a7-4210-9b58-f47d0e3b70e4" />
