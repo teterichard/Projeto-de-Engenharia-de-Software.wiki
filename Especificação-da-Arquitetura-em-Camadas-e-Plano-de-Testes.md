@@ -1,10 +1,27 @@
+
+# Diagrama de Pacotes
+
+Esse diagrama representa a arquitetura em pacotes do sistema, demonstrando a separação entre interface, regras de negócio, entidades do domínio, serviços externos e persistência de dados. Sua estrutura foi organizada para facilitar a manutenção, escalabilidade e reutilização de componentes, seguindo princípios de modularização e separação de responsabilidades.
+
+Principais divisões:
+- <span style="color:#d4b24c"><strong>Telas e Componentes</strong></span>: responsáveis pela interface do usuário.
+- <span style="color:#5b9b5b"><strong>Casos de Uso</strong></span>: gerenciamento das funcionalidades principais do sistema.
+- <span style="color:#c96b6b"><strong>Domínio</strong></span>: entidades e interfaces de repositório.
+- <span style="color:#8c6bb1"><strong>Infraestrutura e Serviços</strong></span>: integração com banco de dados, autenticação, notificações e geolocalização.
+- <span style="color:#d6a85f"><strong>Implementações de Repositório e Serviços</strong></span>: camada responsável pela comunicação com os dados e serviços externos.
+
+***
+
+## Diagrama
+
+<img width="1252" height="840" alt="DiagramaPacotes OFICIAL drawio" src="https://github.com/user-attachments/assets/979cd67a-c6a7-4210-9b58-f47d0e3b70e4" />
 ---
 
 ## Plano de Testes — Caso de Uso Principal: Inscrever-se em Atividade
 
 ### Justificativa da escolha do caso de uso principal
 
-O caso de uso **"Inscrever-se em atividade"** foi escolhido como principal por três razões:
+O caso de uso **"Inscrever-se em atividade"** foi escolhido como principal porque:
 
 1. É o fluxo central que justifica a existência do Topa-aí — sem ele, a proposta de valor não se realiza.
 2. Conecta as duas personas principais: participante e organizador.
@@ -16,7 +33,7 @@ O caso de uso **"Inscrever-se em atividade"** foi escolhido como principal por t
 
 **Tipo:** Teste funcional de caixa preta.
 
-**Técnica principal:** Geração de casos de teste a partir da especificação do caso de uso *(Use Case Testing)*. A técnica consiste em mapear diretamente cada passo do fluxo básico e cada ponto de variação dos fluxos alternativos em um caso de teste.
+**Técnica principal:** Geração de casos de teste a partir da especificação do caso de uso. Ela consiste em mapear cada passo do fluxo básico e cada ponto de variação dos fluxos alternativos em um caso de teste.
 
 **Estratégia de cobertura:**
 - 1 caso de teste para o fluxo básico completo
@@ -25,25 +42,24 @@ O caso de uso **"Inscrever-se em atividade"** foi escolhido como principal por t
 - Casos extras para regras de negócio implícitas (duplicidade de inscrição, combinação de filtros)
 
 **Escopo incluído:**
-- Fluxo básico de inscrição: login → filtrar → selecionar → solicitar participação → ser aceito
+- Fluxo básico de inscrição: login -> filtrar -> selecionar -> solicitar participação -> ser aceito
 - Filtros e busca de atividades
 - Controle de disponibilidade de vagas
 - Aprovação e rejeição de solicitação pelo organizador
 
-**Escopo excluído:**
+**Escopo que excluímos:**
 - Testes de desempenho e carga
-- Testes de segurança/invasão (penetration testing)
-- Funcionalidades de comunidade
-- Integração com APIs externas (geolocalização, push)
+- Testes de segurança e invasão
+- Funcionalidades de comunidades
+- Integração com APIs externas, como a de geolocalização
 
 **Critérios de entrada:**
-- Ambiente configurado com banco populado (mínimo: 3 atividades — uma pública com vaga, uma pública sem vaga e uma privada)
+- Ambiente configurado com banco populado com no mínimo: 3 atividades (uma pública com vaga, uma pública sem vaga e uma privada)
 - Dois usuários cadastrados: um participante e um organizador
 
 **Critérios de saída:**
 - Casos do fluxo básico executados com sucesso
 - Todos os fluxos alternativos cobertos por ao menos um caso de teste
-- Nenhum defeito crítico em aberto
 
 ---
 
@@ -162,22 +178,4 @@ O caso de uso **"Inscrever-se em atividade"** foi escolhido como principal por t
 | CT-07 | Filtros combinados | Básico (passo 3) | Lista filtrada corretamente | RF-05 (filtros múltiplos) | Strategy (filtros) |
 
 ***
-# Diagrama de Pacotes
-
-O diagrama abaixo representa a arquitetura em pacotes do sistema, demonstrando a separação entre interface, regras de negócio, entidades do domínio, serviços externos e persistência de dados.
-
-A estrutura foi organizada para facilitar a manutenção, escalabilidade e reutilização de componentes, seguindo princípios de modularização e separação de responsabilidades.
-
-Principais divisões:
-- <span style="color:#d4b24c"><strong>Telas e Componentes</strong></span>: responsáveis pela interface do usuário.
-- <span style="color:#5b9b5b"><strong>Casos de Uso</strong></span>: gerenciamento das funcionalidades principais do sistema.
-- <span style="color:#c96b6b"><strong>Domínio</strong></span>: entidades e interfaces de repositório.
-- <span style="color:#8c6bb1"><strong>Infraestrutura e Serviços</strong></span>: integração com banco de dados, autenticação, notificações e geolocalização.
-- <span style="color:#d6a85f"><strong>Implementações de Repositório e Serviços</strong></span>: camada responsável pela comunicação com os dados e serviços externos.
-
-***
-
-## Diagrama
-
-<img width="1252" height="840" alt="DiagramaPacotes OFICIAL drawio" src="https://github.com/user-attachments/assets/979cd67a-c6a7-4210-9b58-f47d0e3b70e4" />
 
