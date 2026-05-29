@@ -115,7 +115,7 @@ O caso de uso **"Inscrever-se em atividade"** foi escolhido como principal porqu
 |---|---|
 | **Caso de uso de origem** | Fluxo alternativo 2 — passo 6: não há disponibilidade, não é possível enviar solicitação |
 | **Objetivo** | Verificar que o sistema bloqueia a solicitação quando a atividade está com capacidade máxima atingida |
-| **Pré-condição** | Usuário logado; atividade com `getVagas() == 0` |
+| **Pré-condição** | Usuário logado; atividade com getVagas() == 0 |
 | **Dados de entrada** | Seleção da atividade "Corrida no parque" (capacidade esgotada) |
 | **Passos** | 1. Usuário navega até a atividade sem vagas<br>2. Tenta clicar em "Solicitar participação" |
 | **Resultado esperado** | Sistema exibe mensagem "Atividade sem vagas"; nenhuma participação a mais é criada |
